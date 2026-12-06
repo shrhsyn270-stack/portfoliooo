@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malak Mohamed | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a0a0a;color:#fff}
+nav{display:flex;justify-content:space-between;padding:20px 40px;position:fixed;width:100%;background:#0a0a0a;z-index:10}
+nav b{font-size:22px} nav b span{color:#c9a227}
+nav a{color:#ccc;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:140px 40px 80px;max-width:1100px;margin:auto;gap:40px}
+.hero h1{font-size:56px;line-height:1.1} .hero h1 span{color:#c9a227}
+.hero p{color:#aaa;margin:20px 0;line-height:1.6}
+.hero img{width:340px;height:420px;object-fit:cover;border-radius:20px;border:2px solid #c9a227}
+.btn{background:#fff;color:#000;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
+.btn2{border:1px solid #fff;color:#fff;padding:12px 25px;border-radius:30px;text-decoration:none;margin-left:10px;display:inline-block}
+section{max-width:1100px;margin:auto;padding:60px 40px}
+h2{font-size:32px;margin-bottom:30px} h2 span{color:#c9a227}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#151515;padding:25px;border-radius:15px;border:1px solid #222}
+.card h3{margin-bottom:10px} .card p{color:#aaa;line-height:1.6;font-size:14px}
+.tag{display:inline-block;background:#222;padding:5px 12px;border-radius:20px;font-size:12px;margin:5px 5px 0 0}
+.cert{background:#151515;padding:25px;border-radius:15px;display:flex;gap:20px;align-items:center}
+.cert img{width:220px;border-radius:10px}
+footer{text-align:center;padding:40px;color:#888;border-top:1px solid #222}
+@media(max-width:768px){.hero{flex-direction:column;text-align:center}.hero h1{font-size:36px}.hero img{width:100%;height:350px}.grid{grid-template-columns:1fr}.cert{flex-direction:column}}
+</style>
+</head>
+<body>
+<nav><b>MALAK<span>.</span></b><div><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<div>
+<p style="color:#c9a227">👋 Hello, I'm</p>
+<h1>Malak Mohamed<br><span>Abdeltwaab</span></h1>
+<p>Computer Science Student at Innovation University.<br>I build useful digital products and software that turn ideas into real-world solutions.</p>
+<a class="btn" href="#projects">View My Work ↓</a>
+<a class="btn2" href="mailto:malakmohamed592008@gmail.com">Contact Me</a>
+</div>
+<img src="malak.jpg" alt="Malak Mohamed">
+</div>
+<section id="projects"><h2>Selected <span>Work.</span></h2>
+<div class="grid">
+<div class="card"><p style="color:#c9a227;font-size:12px">FEATURED PROJECT • FULL-STACK</p><h3>🍔 Restaurant Ordering System</h3><p>A full ordering platform for a real restaurant. Customers can browse menu, order online, and track orders. Admin panel to manage menu, orders and payments.</p><div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Database</span></div></div>
+<div class="card"><p style="color:#c9a227;font-size:12px">PROJECT • HARDWARE</p><h3>🖥️ PC Doctor X</h3><p>A computer diagnostics & maintenance project. Learn how computers work from inside, diagnose hardware problems, fix and upgrade PCs, and understand components.</p><div><span class="tag">Hardware</span><span class="tag">Maintenance</span><span class="tag">Diagnostics</span></div></div>
+</div></section>
+<section id="certificates"><h2>Certificates <span>& Learning.</span></h2>
+<div class="cert">
+<img src="certificate.jpg" alt="Certificate">
+<div><h3>Computer Hardware Basics</h3><p style="color:#aaa;margin:10px 0">Offered by Innovation University through Cisco Networking Academy.<br>Completion Date: 05 Dec 2026<br>Instructor: Ahmed Salama</p><span class="tag">Cisco</span><span class="tag">Hardware</span></div>
+</div></section>
+<section><h2>Skills <span>& Tools.</span></h2>
+<div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">Computer Hardware</span><span class="tag">Problem Solving</span><span class="tag">Teamwork</span></div></section>
+<section id="contact"><h2>Let's <span>Collaborate.</span></h2><p style="color:#aaa;line-height:1.6">Have a project, an idea, or an internship opportunity?<br>Email me: <b style="color:#fff">malakmohamed592008@gmail.com</b></p><br><a class="btn" href="mailto:malakmohamed592008@gmail.com">Send Email →</a></section>
+<footer>© 2026 Malak Mohamed Abdeltwaab • Built with ❤️ • Innovation University</footer>
+</body>
+</html>
